@@ -1,0 +1,7 @@
+# Videos on the homepage, newest first.
+# To add one: save its thumbnail to assets/img/videos/<id>.jpg
+# (https://i.ytimg.com/vi/<id>/maxresdefault.jpg) and add an entry here.
+
+- title: Can the Smartest AIs Survive 4-Player Chess?
+  id: N0577WLNvMs
+  channel: hellochess

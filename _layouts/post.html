@@ -1,0 +1,33 @@
+---
+layout: default
+---
+{%- assign words = content | strip_html | number_of_words -%}
+{%- assign minutes = words | divided_by: 230 | at_least: 1 -%}
+{%- assign share_url = page.url | absolute_url | url_encode -%}
+{%- assign share_title = page.title | url_encode -%}
+<article>
+  <h1 class="post-title">{{ page.title }}</h1>
+  {% if page.subtitle %}<p class="post-subtitle">{{ page.subtitle }}</p>{% endif %}
+  <p class="post-meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time> · {{ minutes }} min read</p>
+
+  <div class="post-body">
+{{ content }}
+  </div>
+
+  <hr>
+  <div class="post-end">
+    <p>Share on
+      <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ share_url }}">LinkedIn</a>,
+      <a href="https://x.com/intent/post?text={{ share_title }}&amp;url={{ share_url }}">X</a>,
+      <a href="https://bsky.app/intent/compose?text={{ share_title }}%20{{ share_url }}">Bluesky</a>,
+      <a href="https://news.ycombinator.com/submitlink?u={{ share_url }}&amp;t={{ share_title }}">Hacker News</a>, or
+      <a href="https://www.reddit.com/submit?url={{ share_url }}&amp;title={{ share_title }}">Reddit</a>.</p>
+    <p>Comments? <a href="mailto:{{ site.author.email }}?subject=Re: {{ share_title }}">Email me</a>{% if page.linkedin_post and page.linkedin_post != "" %} or reply on <a href="{{ page.linkedin_post }}">LinkedIn</a>{% endif %}.</p>
+    {% if page.previous or page.next %}
+    <p>
+      {% if page.previous %}Previous: <a href="{{ page.previous.url | relative_url }}">{{ page.previous.title }}</a><br>{% endif %}
+      {% if page.next %}Next: <a href="{{ page.next.url | relative_url }}">{{ page.next.title }}</a>{% endif %}
+    </p>
+    {% endif %}
+  </div>
+</article>

@@ -1,0 +1,56 @@
+# Site settings — GitHub Pages builds this site with Jekyll automatically on push.
+title: John Flickinger
+tagline: Red team operator at IBM X-Force Red
+description: >-
+  John Flickinger is a red team operator at IBM X-Force Red. Essays on AI and security,
+  plus projects in reinforcement learning, game AI, and web development.
+url: "https://johnnyvf24.github.io"
+baseurl: ""
+lang: en_US
+timezone: America/Denver
+
+author:
+  name: John Flickinger
+  email: johnnyvf24@gmail.com
+  linkedin: https://www.linkedin.com/in/john-flickinger-52249365
+  github: https://github.com/johnnyvf24
+
+# Default share image, used when a page has no `image:` of its own (jekyll-seo-tag)
+image: /assets/img/me.jpg
+
+# If you use X, uncomment and add your handle (without the @) to credit share cards to you:
+# twitter:
+#   username: yourhandle
+
+# Optional privacy-friendly analytics. Create a free site at https://www.goatcounter.com
+# and put its code here (e.g. "johnnyvf24"). Leave blank to disable.
+goatcounter: ""
+
+# Writing
+permalink: /blog/:title/
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  syntax_highlighter: rouge
+
+defaults:
+  - scope: { path: "", type: posts }
+    values:
+      layout: post
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+
+exclude:
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules
+  - "*.docx"
+  - _notes
+  - scripts

@@ -1,0 +1,105 @@
+# Projects on the homepage, in this order.
+# summary = the short line under the title. details = the longer text behind "More" (Markdown ok).
+
+- title: Experiments with LLM memory
+  when: 2026, ongoing
+  summary: >-
+    Reading the cartridges paper and trying ways to compress the KV cache and distill context
+    into model weights. This is where the ideas in my first essay came from.
+
+- title: rtlm.ai
+  when: 2026, ongoing
+  summary: >-
+    A self-hosted inference platform for open-weight fine-tunes, with a harness that compares them against
+    commercial APIs through OpenRouter. It's connected to a GOAD lab for testing.
+
+- title: 4 Player Chess on Chess.com
+  when: 2017, freelance
+  image: /assets/img/portfolio/4playerchesscom.png
+  link: https://www.chess.com/4-player-chess
+  video: https://www.youtube.com/embed/Giqbk-vSMlc
+  summary: >-
+    I was hired to integrate my Hellochess project into Chess.com, running on a Node/Redis cluster that could
+    update with zero downtime. It's still up today.
+  details: |
+    By far one of the most impressive projects I have built to date is still up on chess.com. Recently
+    graduated and while freelancing, I was hired to integrate my other project, Hellochess, into chess.com as
+    a proof-of-concept. Of course the initial version was not nearly as refined as the current version, but
+    even then most of the core features were there, including drawing arrows during team games.
+
+- title: Hellochess & Tetra AI
+  when: College
+  image: /assets/img/portfolio/hellochess.png
+  detail_image: /assets/img/portfolio/tetra.gif
+  summary: >-
+    A site for playing 4 player chess online, back when there wasn't one, plus Tetra, a 4 player chess engine
+    I wrote from scratch.
+  details: |
+    Hellochess is a website I built after having a year long cooperative education hiatus from college.
+    While at the job, one of my coworkers brought a 4 player chess board to work and everyone in the office
+    took turns playing. When looking for a way to play online, I found that there was no way to play 4 player
+    chess online. So I built Hellochess in my spare time. The project evolved several times from PHP to
+    Node.js and finally to React.js. The website eventually had a small community of players and was a great
+    way to learn modern web development.
+
+    Several enhancements were made to the website including a 4 player chess engine that I built from
+    scratch. The engine is called Tetra AI and is a minimax algorithm with alpha-beta pruning. A fellow
+    developer named Joe also added schess to the website. Here is [Joe's github](https://github.com/jak3122).
+
+- title: Overcooked AI
+  when: 2023, Georgia Tech
+  image: /assets/img/portfolio/overcookedai.png
+  detail_image: /assets/img/portfolio/a2c_asymmetric_room_solved.gif
+  summary: >-
+    Final project for the Reinforcement Learning course at Georgia Tech: train two agents to cook together.
+  details: |
+    In Fall 2023, I took a Reinforcement Learning course at Georgia Tech, which was my favorite course in
+    OMSA. The course was created by Dr. Charles Isbell and Dr. Michael Littman and was quite challenging. For
+    fall 2023, the final project introduced a new multi-agent environment based on the game Overcooked. The
+    goal was to create a pair of AI agents that could work together to solve multiple layouts.
+
+    Ultimately, I was only able to solve 2 out of 5 layouts, but I was able to get the agents to work
+    together. The agents were trained using A2C, and I got the chance to experiment with other algorithms
+    such as DQN and SARSA.
+
+- title: Experiments with Mancala
+  when: College to now
+  image: /assets/img/portfolio/mcts_vis.png
+  detail_image: /assets/img/portfolio/gmkalah.png
+  summary: >-
+    Mancala AIs I've been building since college, from an alpha-beta engine in C to AlphaZero in PyTorch.
+  details: |
+    I first learned the game on an old Nokia mobile phone and have been fascinated ever since. During my
+    undergraduate AI course our teacher challenged the class to a mancala tournament using 6 pebbles per
+    pit. I was able to win the tournament convincingly using GMKalah, a mancala AI I built in C using
+    alpha-beta pruning and a strong evaluation function.
+
+    I have since built a more original AlphaZero Mancala AI using Python and PyTorch, with additional
+    features that graph the Monte Carlo Tree Search as the AI expands the search space. My goal is to enhance
+    it with MuZero and finally dethrone my old GMKalah AI.
+
+- title: MESH smart home controller
+  when: 2016–2017, NMSU
+  image: /assets/img/portfolio/mesh_multiview.jpg
+  detail_image: /assets/img/portfolio/mesh1.png
+  summary: >-
+    NSF-funded research at New Mexico State on distributed smart homes that reduce peak power use.
+  details: |
+    From early 2016 till my graduation in May 2017 I worked for Dr. William Yeoh on a National Science
+    Foundation funded project. The project, which we named MESH (Multi-agent Energy-efficient Smart Homes),
+    was a distributed smart home project with the aim of reducing peak power consumption.
+
+    The team met several hiccups, and one of them required a re-write of our entire code-base, so I
+    re-wrote my PHP/CodeIgniter application in Node.js and Express. Ultimately a basic version of the
+    application was finished, and I am really happy with the resulting application that used TypeScript,
+    React, Redux, and Node.js.
+
+- title: Aura Health teacher portal
+  when: Freelance
+  image: /assets/img/portfolio/aura_login.png
+  detail_image: /assets/img/portfolio/aura.png
+  summary: >-
+    A web portal for a meditation app, built with Next.js and Firebase.
+  details: |
+    A freelance project for Aura Health, a meditation app. The website supplemented the app by allowing
+    teachers to upload meditations and choose emotions, audio files, course titles, etc.

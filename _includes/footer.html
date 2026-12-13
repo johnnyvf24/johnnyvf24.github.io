@@ -1,0 +1,13 @@
+<footer class="site-footer">
+  <div class="page">
+    <p>
+      <a href="mailto:{{ site.author.email }}">Email</a>
+      <a href="{{ site.author.linkedin }}" rel="me">LinkedIn</a>
+      <a href="{{ site.author.github }}" rel="me">GitHub</a>
+    </p>
+    <p>&copy; {{ site.time | date: '%Y' }} John Flickinger. Opinions are my own, not IBM's.</p>
+  </div>
+</footer>
+{% if site.goatcounter and site.goatcounter != "" %}
+<script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+{% endif %}

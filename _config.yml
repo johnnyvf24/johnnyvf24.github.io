@@ -33,6 +33,8 @@ kramdown:
   input: GFM
   hard_wrap: false
   syntax_highlighter: rouge
+  # Show -- and --- exactly as typed instead of converting them to dashes.
+  typographic_symbols: { ndash: "--", mdash: "---" }
 
 defaults:
   - scope: { path: "", type: posts }

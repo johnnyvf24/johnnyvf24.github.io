@@ -59,7 +59,7 @@ False, the problem with this counterargument is that it’s easily debunked. Bei
 
 Then was Terence Tao’s statement false? Also, If the best humans can’t understand AI, does that make humans obsolete? The answer is, of course, no. Not yet.
 
-Throughout my prolonged use and study of AI, I’ve come to the same conclusion repeatedly. The reason we can still outperform the machines largely does not relate to what we call reasoning - it relates to memory (yes, I used an em dash, sue me).
+Throughout my prolonged use and study of AI, I’ve come to the same conclusion repeatedly. The reason we can still outperform the machines largely does not relate to what we call reasoning -- it relates to memory (yes, I used an em dash, sue me).
 
 It’s a strange statement to make, that AI sucks at memory, and many would say that’s wrong. Example counterpoints might be: “ChatGPT can remember what I did yesterday”, “ChatGPT knows the whole history of the world”, and “ChatGPT can query databases to access anything it doesn’t know”.
 
@@ -115,7 +115,7 @@ The cycle is simple, prompt -> watch -> retask -> repeat. The watch and retask s
 
 I want to be clear, there are alternatives to a human-backed memory agent (retrieval augmented generation, tool calling, etc...), however, in my mind they are not a real solution to holding information in a model’s weights, because information in weights can be reasoned over. A model that spends half its short-term memory retrieving a fact that was in a previous context window has already wasted a significant amount of its bandwidth.
 
-But again, I digress; Cybersecurity is not the only domain where having a long-running working memory of a project is useful. There is a difference between being able to retrieve and understanding what to retrieve and when to retrieve it. That is why I consider the true distribution of intelligence to be a joint distribution. I had AI fully make the following diagram too.
+But again, I digress; Cybersecurity is not the only domain where having a long-running working memory of a project is useful. There is a difference between being able to retrieve and understanding what to retrieve and when to retrieve it. That is why I consider the true distribution of intelligence to be a mixture distribution. I had AI fully make the following diagram too.
 
 <figure class="fig-wide">
   <img src="/assets/img/posts/the-case-for-the-human/joint-distribution.png" alt="Two plots. Left, partial adoption: a broad bell curve of unaugmented humans centered at 50 plus a sharp spike of AI-augmented humans at the AI baseline of 85. Right, universal adoption: almost everyone is compressed into a spike at 85, with a small shaded tail of domain experts who push beyond it." width="2250" height="900" loading="lazy">
@@ -131,7 +131,7 @@ But again, I digress; Cybersecurity is not the only domain where having a long-r
 
 Unfortunately, not much longer, unless we artificially stop improvements. Continual Learning is an active field of research. Realistically, Reinforcement Learning already creates experience with individual swarms of agents and merges that experience into a single gradient that impacts the models' weights at a single training step. However, outside of top-level labs, few can afford to train on a continual basis, and no one knows how to do it with minimal training examples. I am, of course, guessing here, because I’m sure we are a breakthrough or two away from that, and maybe that information has been hidden from the public, or already out on some arxiv.org paper I haven’t investigated.
 
-However, I would advise my AI colleagues to maybe reconsider not solving this *right* now. AI is plenty capable now, and if we truly want to get alignment right, we need to ensure policy has enough time to catch up, because let’s face it; that is already a losing battle. I’m fully aware that progress stops for no one, or does it?
+However, I would advise my AI colleagues to maybe consider not solving this *right* now. AI is plenty capable now, and if we truly want to get alignment right, we need to ensure policy has enough time to catch up, because let’s face it; that is already a losing battle. I’m fully aware that progress stops for no one, or does it?
 
 ## So, Terence Tao is right?
 

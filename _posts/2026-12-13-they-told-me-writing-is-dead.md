@@ -1,5 +1,5 @@
 ---
-title: "The case for the human"
+title: "They told me writing is dead"
 subtitle: "The last major hurdle to AI supremacy is memory – maybe we should stop there."
 description: "They told me writing is dead, but I am not a writer. The last major hurdle to AI supremacy is memory – maybe we should stop there."
 image: /assets/img/posts/the-case-for-the-human/og.png
@@ -17,7 +17,7 @@ Therefore, I write to you, with human words, purposely avoiding the use of AI wi
 
 Now, I’m not the Terence Tao of my field, but what I do have, that I think few others do, is a strong understanding of many domains in computer software, including cybersecurity, system design, and data science.  Why am I telling you this? Because, I have a conjecture that humans are still (intellectually) relevant, but only if AI doesn’t attain a stronger form of memory.
 
-## They told me math was dead, but I’m not a mathematician.
+## They told me math is dead, but I’m not a mathematician.
 
 So, it’s established that I’m not Terence Tao. However, this *is* Terence Tao.
 
@@ -91,7 +91,7 @@ Contrast this to humans, humans have a limited working set of information, but a
 
 But I digress, there is much more I can say about why this process is fundamental to intelligence, but I will instead reference you to Daniel Kahneman’s fantastic book, *Thinking Fast and Slow*. Transitioning insights from SYSTEM II (reasoning) to SYSTEM I (weights/muscle memory) is fundamental to how humans operate. AI does it, but last I checked, it doesn’t do it well. Please allow me to relate this capability to a field I know well, Cybersecurity.
 
-## They told me cybersecurity was dead, and maybe it is.
+## They told me cybersecurity is dead, and maybe it is.
 
 The world has taken notice; computer systems are *not* flawless. AI has gotten exceedingly good at finding previously unknown vulnerabilities in software, and it hurts humanity. Encryption is the least of it. Encryption protects the world, but as a person who breaches systems (in an authorized way) day in and day out, I can tell you, that’s not the biggest problem right now.
 
